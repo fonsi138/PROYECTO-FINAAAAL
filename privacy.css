@@ -1,0 +1,149 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+body {
+  background: #ffffff;
+  color: #000;
+}
+
+
+.navbar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 25px 60px;
+  z-index: 100;
+}
+
+/* LOGO */
+.logo img {
+  height: 40px;
+  width: auto;
+  display: block;
+}
+
+/* MENU */
+.menu {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  padding: 10px 30px;
+  border-radius: 30px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+}
+
+.menu li a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+}
+
+/* PROFILE */
+.profile {
+  font-size: 22px;
+  color: white;
+}* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  height: 100vh;
+}
+
+/* HERO */
+.terms-hero {
+  position: relative;
+  height: 100vh;
+  background-image: url("images/terms-bg.jpg"); /* cambia la ruta */
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  padding: 0 8%;
+  color: white;
+}
+
+/* Overlay oscuro */
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+}
+
+/* Contenido */
+.content {
+  position: relative;
+  max-width: 900px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+/* Titulo */
+.content h1 {
+  font-size: 64px;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+/* Texto */
+.content p {
+  font-size: 14px;
+  line-height: 1.8;
+  opacity: 0.9;
+}
+ /* ========================= */
+/* FOOTER */
+/* ========================= */
+
+.site-footer {
+  background: linear-gradient(to bottom, #1e1e1e, #141414);
+  color: #bdbdbd;
+  padding: 60px 80px 30px;
+  font-size: 0.95rem;
+}
+
+.footer-top {
+  display: flex;
+  gap: 120px;
+  padding-bottom: 40px;
+}
+
+.footer-column h4 {
+  color: white;
+  margin-bottom: 16px;
+  font-size: 1rem;
+}
+
+.footer-column a {
+  display: block;
+  color: #bdbdbd;
+  text-decoration: none;
+  margin-bottom: 10px;
+  transition: color 0.3s;
+}
+
+.footer-column a:hover {
+  color: white;
+}
+
+.footer-bottom {
+  border-top: 1px solid #333;
+  padding-top: 20px;
+  color: #8e8e8e;
+  font-size: 0.85rem;
+}

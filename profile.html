@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi Perfil | Tlalli</title>
+  <link rel="stylesheet" href="ui.css">
+  <link rel="stylesheet" href="profile.css">
+</head>
+<body>
+  <section class="hero-panel" style="background-image: url('Imagenes/CDMX1.jpeg');">
+    <nav class="navbar">
+      <div class="logo logo-white">
+        <img src="TlalliLogo.png" alt="Tlalli logo">
+      </div>
+
+      <ul class="menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="map.html">Map</a></li>
+        <li><a href="wishlist.html">Wishlist</a></li>
+      </ul>
+
+      <a class="profile" href="profile.html" aria-label="Mi perfil">
+        <svg class="profile-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 12a4 4 0 1 0-4-4 4 4 0 0 0 4 4Zm0 2c-4 0-7 2-7 4.5V20h14v-1.5C19 16 16 14 12 14Z"/></svg>
+      </a>
+    </nav>
+
+    <div class="hero-content">
+      <div class="profile-card">
+        <h1>Mi cuenta</h1>
+        <p id="session-greeting">Hola. Bienvenida a Tlalli.</p>
+        <div class="profile-actions">
+          <a href="wishlist.html"><button type="button">Ir a wishlist</button></a>
+          <button type="button" id="logout-btn" class="logout-btn">Cerrar sesión</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div class="footer-column">
+        <h4>Main</h4>
+        <a href="index.html">Home</a>
+        <a href="map.html">Map</a>
+        <a href="wishlist.html">Wishlist</a>
+      </div>
+
+      <div class="footer-column">
+        <h4>Support</h4>
+        <a href="terms.html">Terms & Conditions</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="contact.html">Contact us</a>
+      </div>
+
+      <div class="footer-column">
+        <h4>Socials</h4>
+        <a href="#">Instagram</a>
+        <a href="#">Facebook</a>
+        <a href="#">X</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      ©2026 TLALLI all rights reserved
+    </div>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>

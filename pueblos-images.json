@@ -1,0 +1,991 @@
+{
+  "michoacan": {
+    "cuitzeodelporvenir": [
+      "Imagenes_Pueblos/Michoacan/Cuitzeo del Porvenir/Cuitzeo del Porvenir 2.jpg",
+      "Imagenes_Pueblos/Michoacan/Cuitzeo del Porvenir/Cuitzeo del Porvenir 3.jpg",
+      "Imagenes_Pueblos/Michoacan/Cuitzeo del Porvenir/Cuitzeo del Porvenir 4.jpg",
+      "Imagenes_Pueblos/Michoacan/Cuitzeo del Porvenir/Cuitzeo del Porvenir 7.jpg"
+    ],
+    "angangueo": [
+      "Imagenes_Pueblos/Michoacan/Angangueo/Angangueo 1.jpg",
+      "Imagenes_Pueblos/Michoacan/Angangueo/Angangueo 2.jpg",
+      "Imagenes_Pueblos/Michoacan/Angangueo/Angangueo 3.jpg",
+      "Imagenes_Pueblos/Michoacan/Angangueo/Angangueo 6.jpg",
+      "Imagenes_Pueblos/Michoacan/Angangueo/Angangueo 7.jpg",
+      "Imagenes_Pueblos/Michoacan/Angangueo/Angangueo 8.webp"
+    ],
+    "patzcuaro": [
+      "Imagenes_Pueblos/Michoacan/Pátzcuaro/Pátzcuaro 6.jpg",
+      "Imagenes_Pueblos/Michoacan/Pátzcuaro/Pátzcuaro7.jpg"
+    ]
+  },
+  "nuevoleon": {
+    "bustamante": [
+      "Imagenes_Pueblos/NuevoLeon/Bustamante/Bustamante 1.jpg",
+      "Imagenes_Pueblos/NuevoLeon/Bustamante/Bustamante 2.jpg",
+      "Imagenes_Pueblos/NuevoLeon/Bustamante/Bustamante 3.jpg",
+      "Imagenes_Pueblos/NuevoLeon/Bustamante/Bustamante 4.jpeg",
+      "Imagenes_Pueblos/NuevoLeon/Bustamante/Bustamante 5.jpg",
+      "Imagenes_Pueblos/NuevoLeon/Bustamante/Bustamante 6.png"
+    ],
+    "linares": [
+      "Imagenes_Pueblos/NuevoLeon/Linares/Linares 1.jpg",
+      "Imagenes_Pueblos/NuevoLeon/Linares/Linares 2.png",
+      "Imagenes_Pueblos/NuevoLeon/Linares/Linares 3.jpg",
+      "Imagenes_Pueblos/NuevoLeon/Linares/Linares 4.jpg",
+      "Imagenes_Pueblos/NuevoLeon/Linares/Linares 5.jpg",
+      "Imagenes_Pueblos/NuevoLeon/Linares/Linares 6.jpg",
+      "Imagenes_Pueblos/NuevoLeon/Linares/Linares 7.jpg",
+      "Imagenes_Pueblos/NuevoLeon/Linares/Linares 8.jpg"
+    ],
+    "generalteran": [
+      "Imagenes_Pueblos/NuevoLeon/General Terán/General Terán 1.jpg",
+      "Imagenes_Pueblos/NuevoLeon/General Terán/General Terán 2.jpg",
+      "Imagenes_Pueblos/NuevoLeon/General Terán/General Terán 3.jpg",
+      "Imagenes_Pueblos/NuevoLeon/General Terán/General Terán 4.jpg",
+      "Imagenes_Pueblos/NuevoLeon/General Terán/General Terán 5.jpg"
+    ],
+    "generalzaragoza": [
+      "Imagenes_Pueblos/NuevoLeon/General Zaragoza/General Zaragoza 1.jpg",
+      "Imagenes_Pueblos/NuevoLeon/General Zaragoza/General Zaragoza 2.jpg"
+    ]
+  },
+  "guanajuato": {
+    "jalpadecanovas": [
+      "Imagenes_Pueblos/Guanajuato/Jalpa de Cánovas/Jalpa de Cánovas 1.jpg",
+      "Imagenes_Pueblos/Guanajuato/Jalpa de Cánovas/Jalpa de Cánovas 2.jpg",
+      "Imagenes_Pueblos/Guanajuato/Jalpa de Cánovas/Jalpa de Cánovas 3.jpg",
+      "Imagenes_Pueblos/Guanajuato/Jalpa de Cánovas/Jalpa de Cánovas 4.jpg",
+      "Imagenes_Pueblos/Guanajuato/Jalpa de Cánovas/Jalpa de Cánovas 5.jpg",
+      "Imagenes_Pueblos/Guanajuato/Jalpa de Cánovas/Jalpa de Cánovas 6.jpg"
+    ],
+    "doloreshidalgo": [
+      "Imagenes_Pueblos/Guanajuato/Dolores Hidalgo/Dolores Hidalgo 1.jpg",
+      "Imagenes_Pueblos/Guanajuato/Dolores Hidalgo/Dolores Hidalgo 10.jpg",
+      "Imagenes_Pueblos/Guanajuato/Dolores Hidalgo/Dolores Hidalgo 2.jpg",
+      "Imagenes_Pueblos/Guanajuato/Dolores Hidalgo/Dolores Hidalgo 3.jpg",
+      "Imagenes_Pueblos/Guanajuato/Dolores Hidalgo/Dolores Hidalgo 4.jpg",
+      "Imagenes_Pueblos/Guanajuato/Dolores Hidalgo/Dolores Hidalgo 5.jpg",
+      "Imagenes_Pueblos/Guanajuato/Dolores Hidalgo/Dolores Hidalgo 6.jpg",
+      "Imagenes_Pueblos/Guanajuato/Dolores Hidalgo/Dolores Hidalgo 7.jpg",
+      "Imagenes_Pueblos/Guanajuato/Dolores Hidalgo/Dolores Hidalgo 8.jpg",
+      "Imagenes_Pueblos/Guanajuato/Dolores Hidalgo/Dolores Hidalgo 9.jpg"
+    ],
+    "comonfort": [
+      "Imagenes_Pueblos/Guanajuato/Comonfort/Comonfort 1.jpg",
+      "Imagenes_Pueblos/Guanajuato/Comonfort/Comonfort 2.jpg",
+      "Imagenes_Pueblos/Guanajuato/Comonfort/Comonfort 3.jpg",
+      "Imagenes_Pueblos/Guanajuato/Comonfort/Comonfort 4.jpg",
+      "Imagenes_Pueblos/Guanajuato/Comonfort/Comonfort 5.jpg",
+      "Imagenes_Pueblos/Guanajuato/Comonfort/Comonfort 6.jpg",
+      "Imagenes_Pueblos/Guanajuato/Comonfort/Comonfort 7.jpg",
+      "Imagenes_Pueblos/Guanajuato/Comonfort/Comonfort 8.webp"
+    ]
+  },
+  "nayarit": {
+    "compostela": [
+      "Imagenes_Pueblos/Nayarit/Compostela/Ahuacatlán 1.jpg",
+      "Imagenes_Pueblos/Nayarit/Compostela/Compostela 1.jpg",
+      "Imagenes_Pueblos/Nayarit/Compostela/Compostela 2.jpg",
+      "Imagenes_Pueblos/Nayarit/Compostela/Compostela 3.jpg",
+      "Imagenes_Pueblos/Nayarit/Compostela/Compostela 4.jpg"
+    ],
+    "ahuacatlan": [
+      "Imagenes_Pueblos/Nayarit/Ahuacatlán/Ahuacatlán 1.jpg",
+      "Imagenes_Pueblos/Nayarit/Ahuacatlán/Ahuacatlán 10.jpg",
+      "Imagenes_Pueblos/Nayarit/Ahuacatlán/Ahuacatlán 11.jpg",
+      "Imagenes_Pueblos/Nayarit/Ahuacatlán/Ahuacatlán 12.webp",
+      "Imagenes_Pueblos/Nayarit/Ahuacatlán/Ahuacatlán 2.jpg",
+      "Imagenes_Pueblos/Nayarit/Ahuacatlán/Ahuacatlán 3.jpg",
+      "Imagenes_Pueblos/Nayarit/Ahuacatlán/Ahuacatlán 4.jpeg",
+      "Imagenes_Pueblos/Nayarit/Ahuacatlán/Ahuacatlán 5.jpg",
+      "Imagenes_Pueblos/Nayarit/Ahuacatlán/Ahuacatlán 6.jpg",
+      "Imagenes_Pueblos/Nayarit/Ahuacatlán/Ahuacatlán 7.jpg",
+      "Imagenes_Pueblos/Nayarit/Ahuacatlán/Ahuacatlán 8.jpg",
+      "Imagenes_Pueblos/Nayarit/Ahuacatlán/Ahuacatlán 9.jpg"
+    ],
+    "amatlandecanas": [
+      "Imagenes_Pueblos/Nayarit/Amatlán de Cañas/Amatlán de Cañas 1.jpg",
+      "Imagenes_Pueblos/Nayarit/Amatlán de Cañas/Amatlán de Cañas 10.jpg",
+      "Imagenes_Pueblos/Nayarit/Amatlán de Cañas/Amatlán de Cañas 11.jpg",
+      "Imagenes_Pueblos/Nayarit/Amatlán de Cañas/Amatlán de Cañas 12.jpg",
+      "Imagenes_Pueblos/Nayarit/Amatlán de Cañas/Amatlán de Cañas 13.jpg",
+      "Imagenes_Pueblos/Nayarit/Amatlán de Cañas/Amatlán de Cañas 14.jpg",
+      "Imagenes_Pueblos/Nayarit/Amatlán de Cañas/Amatlán de Cañas 15.jpg",
+      "Imagenes_Pueblos/Nayarit/Amatlán de Cañas/Amatlán de Cañas 16.jpg",
+      "Imagenes_Pueblos/Nayarit/Amatlán de Cañas/Amatlán de Cañas 2.jpg",
+      "Imagenes_Pueblos/Nayarit/Amatlán de Cañas/Amatlán de Cañas 3.jpg",
+      "Imagenes_Pueblos/Nayarit/Amatlán de Cañas/Amatlán de Cañas 4.jpg",
+      "Imagenes_Pueblos/Nayarit/Amatlán de Cañas/Amatlán de Cañas 5.jpg",
+      "Imagenes_Pueblos/Nayarit/Amatlán de Cañas/Amatlán de Cañas 6.jpg",
+      "Imagenes_Pueblos/Nayarit/Amatlán de Cañas/Amatlán de Cañas 7.jpg",
+      "Imagenes_Pueblos/Nayarit/Amatlán de Cañas/Amatlán de Cañas 8.jpg",
+      "Imagenes_Pueblos/Nayarit/Amatlán de Cañas/Amatlán de Cañas 9.jpg"
+    ]
+  },
+  "guerrero": {
+    "taxco": [
+      "Imagenes_Pueblos/Guerrero/Taxco/Taxco 1.jpg",
+      "Imagenes_Pueblos/Guerrero/Taxco/Taxco 2.jpg",
+      "Imagenes_Pueblos/Guerrero/Taxco/Taxco 3.jpg",
+      "Imagenes_Pueblos/Guerrero/Taxco/Taxco 4.jpg",
+      "Imagenes_Pueblos/Guerrero/Taxco/Taxco 5.jpg",
+      "Imagenes_Pueblos/Guerrero/Taxco/Taxco 6.jpg"
+    ],
+    "ixcateopandecuauhtemoc": [
+      "Imagenes_Pueblos/Guerrero/Ixcateopan de Cuauhtémoc/Ixcateopan de Cuauhtémoc 1.jpg",
+      "Imagenes_Pueblos/Guerrero/Ixcateopan de Cuauhtémoc/Ixcateopan de Cuauhtémoc 2.jpg",
+      "Imagenes_Pueblos/Guerrero/Ixcateopan de Cuauhtémoc/Ixcateopan de Cuauhtémoc 3.jpg",
+      "Imagenes_Pueblos/Guerrero/Ixcateopan de Cuauhtémoc/Ixcateopan de Cuauhtémoc 4.jpg",
+      "Imagenes_Pueblos/Guerrero/Ixcateopan de Cuauhtémoc/Ixcateopan de Cuauhtémoc 5.jpg",
+      "Imagenes_Pueblos/Guerrero/Ixcateopan de Cuauhtémoc/Ixcateopan de Cuauhtémoc 6.jpg",
+      "Imagenes_Pueblos/Guerrero/Ixcateopan de Cuauhtémoc/Ixcateopan de Cuauhtémoc 7.jpg"
+    ],
+    "zihuatanejo": [
+      "Imagenes_Pueblos/Guerrero/Zihuatanejo/Zihuatanejo 1.jpg",
+      "Imagenes_Pueblos/Guerrero/Zihuatanejo/Zihuatanejo 10.jpg",
+      "Imagenes_Pueblos/Guerrero/Zihuatanejo/Zihuatanejo 11.jpg",
+      "Imagenes_Pueblos/Guerrero/Zihuatanejo/Zihuatanejo 2.jpg",
+      "Imagenes_Pueblos/Guerrero/Zihuatanejo/Zihuatanejo 3.jpg",
+      "Imagenes_Pueblos/Guerrero/Zihuatanejo/Zihuatanejo 4.jpg",
+      "Imagenes_Pueblos/Guerrero/Zihuatanejo/Zihuatanejo 5.jpg",
+      "Imagenes_Pueblos/Guerrero/Zihuatanejo/Zihuatanejo 6.jpg",
+      "Imagenes_Pueblos/Guerrero/Zihuatanejo/Zihuatanejo 7.jpg",
+      "Imagenes_Pueblos/Guerrero/Zihuatanejo/Zihuatanejo 8.jpg",
+      "Imagenes_Pueblos/Guerrero/Zihuatanejo/Zihuatanejo 9.jpg"
+    ]
+  },
+  "jalisco": {
+    "ajijic": [
+      "Imagenes_Pueblos/Jalisco/Ajijic/Ajijic 1.jpg",
+      "Imagenes_Pueblos/Jalisco/Ajijic/Ajijic 2.jpg",
+      "Imagenes_Pueblos/Jalisco/Ajijic/Ajijic 3.jpg",
+      "Imagenes_Pueblos/Jalisco/Ajijic/Ajijic 4.jpg",
+      "Imagenes_Pueblos/Jalisco/Ajijic/Ajijic 5.jpg",
+      "Imagenes_Pueblos/Jalisco/Ajijic/Ajijic 6.jpg",
+      "Imagenes_Pueblos/Jalisco/Ajijic/Ajijic 7.jpg",
+      "Imagenes_Pueblos/Jalisco/Ajijic/Ajijic 8.jpg"
+    ],
+    "mazamitla": [
+      "Imagenes_Pueblos/Jalisco/Mazamitla/Mazamitla 1.jpg",
+      "Imagenes_Pueblos/Jalisco/Mazamitla/Mazamitla 3.jpg",
+      "Imagenes_Pueblos/Jalisco/Mazamitla/Mazamitla 5.jpg",
+      "Imagenes_Pueblos/Jalisco/Mazamitla/Mazamitla 6.webp"
+    ],
+    "cocula": [
+      "Imagenes_Pueblos/Jalisco/Cocula/Cocula 1.jpg",
+      "Imagenes_Pueblos/Jalisco/Cocula/Cocula 2.jpg",
+      "Imagenes_Pueblos/Jalisco/Cocula/Cocula 3.jpg",
+      "Imagenes_Pueblos/Jalisco/Cocula/Cocula 4.jpg",
+      "Imagenes_Pueblos/Jalisco/Cocula/Cocula 5.jpg"
+    ]
+  },
+  "morelos": {
+    "tlayacapan": [
+      "Imagenes_Pueblos/Morelos/Tlayacapan/Tlayacapan 3.jpg",
+      "Imagenes_Pueblos/Morelos/Tlayacapan/Tlayacapan 4.jpg",
+      "Imagenes_Pueblos/Morelos/Tlayacapan/Tlayacapan 5.jpg",
+      "Imagenes_Pueblos/Morelos/Tlayacapan/Tlayacapan 6.jpg"
+    ],
+    "tepoztlan": [
+      "Imagenes_Pueblos/Morelos/Tepoztlán/Tepoztlán 5.jpg",
+      "Imagenes_Pueblos/Morelos/Tepoztlán/Tepoztlán 8.jpeg"
+    ],
+    "tlaltizapandezapata": [
+      "Imagenes_Pueblos/Morelos/Tlaltizapán de Zapata/Tlaltizapán de Zapata 1.png",
+      "Imagenes_Pueblos/Morelos/Tlaltizapán de Zapata/Tlaltizapán de Zapata 2.jpg",
+      "Imagenes_Pueblos/Morelos/Tlaltizapán de Zapata/Tlaltizapán de Zapata 3.webp",
+      "Imagenes_Pueblos/Morelos/Tlaltizapán de Zapata/Tlaltizapán de Zapata 4.jpg"
+    ]
+  },
+  "durango": {
+    "nombrededios": [
+      "Imagenes_Pueblos/Durango/Nombre de Dios/Nombre de Dios 1.jpg",
+      "Imagenes_Pueblos/Durango/Nombre de Dios/Nombre de Dios 2.jpg",
+      "Imagenes_Pueblos/Durango/Nombre de Dios/Nombre de Dios 3.jpg",
+      "Imagenes_Pueblos/Durango/Nombre de Dios/Nombre de Dios 4.jpg",
+      "Imagenes_Pueblos/Durango/Nombre de Dios/Nombre de Dios 5.jpg",
+      "Imagenes_Pueblos/Durango/Nombre de Dios/Nombre de Dios 6.jpg",
+      "Imagenes_Pueblos/Durango/Nombre de Dios/Nombre de Dios 7.webp",
+      "Imagenes_Pueblos/Durango/Nombre de Dios/Nombre de Dios 8.jpg"
+    ],
+    "mapimi": [
+      "Imagenes_Pueblos/Durango/Mapimí/Mapimí 1.jpg",
+      "Imagenes_Pueblos/Durango/Mapimí/Mapimí 2.jpg",
+      "Imagenes_Pueblos/Durango/Mapimí/Mapimí 3.jpg",
+      "Imagenes_Pueblos/Durango/Mapimí/Mapimí 4.jpg",
+      "Imagenes_Pueblos/Durango/Mapimí/Mapimí 5.jpg",
+      "Imagenes_Pueblos/Durango/Mapimí/Mapimí 6.jpg"
+    ]
+  },
+  "chihuahua": {
+    "guachochi": [
+      "Imagenes_Pueblos/Chihuahua/Guachochi/Guachochi 1.jpg",
+      "Imagenes_Pueblos/Chihuahua/Guachochi/Guachochi 2.webp",
+      "Imagenes_Pueblos/Chihuahua/Guachochi/Guachochi 3.jpg",
+      "Imagenes_Pueblos/Chihuahua/Guachochi/Guachochi 4.jpg",
+      "Imagenes_Pueblos/Chihuahua/Guachochi/Guachochi 5.jpg",
+      "Imagenes_Pueblos/Chihuahua/Guachochi/Guachochi 6.jpg",
+      "Imagenes_Pueblos/Chihuahua/Guachochi/Guachochi 7.jpg",
+      "Imagenes_Pueblos/Chihuahua/Guachochi/Guachochi 8.webp",
+      "Imagenes_Pueblos/Chihuahua/Guachochi/Guachochi 9.jpeg"
+    ],
+    "casasgrandes": [
+      "Imagenes_Pueblos/Chihuahua/Casas Grandes/Casas Grandes 1.jpg",
+      "Imagenes_Pueblos/Chihuahua/Casas Grandes/Casas Grandes 2.jpg",
+      "Imagenes_Pueblos/Chihuahua/Casas Grandes/Casas Grandes 4.jpg",
+      "Imagenes_Pueblos/Chihuahua/Casas Grandes/Casas Grandes 6.jpg",
+      "Imagenes_Pueblos/Chihuahua/Casas Grandes/Casas Grandes 7.jpg",
+      "Imagenes_Pueblos/Chihuahua/Casas Grandes/Casas Grandes 8.jpg"
+    ],
+    "creel": [
+      "Imagenes_Pueblos/Chihuahua/Creel/Creel 1.jpg",
+      "Imagenes_Pueblos/Chihuahua/Creel/Creel 2.jpg",
+      "Imagenes_Pueblos/Chihuahua/Creel/Creel 3.jpg",
+      "Imagenes_Pueblos/Chihuahua/Creel/Creel 4.jpg",
+      "Imagenes_Pueblos/Chihuahua/Creel/Creel 5.jpg",
+      "Imagenes_Pueblos/Chihuahua/Creel/Creel 6.jpeg"
+    ],
+    "batopilas": [
+      "Imagenes_Pueblos/Chihuahua/Batopilas/Batopilas 1.jpg",
+      "Imagenes_Pueblos/Chihuahua/Batopilas/Batopilas 5.jpg",
+      "Imagenes_Pueblos/Chihuahua/Batopilas/Batopilas 7.jpg",
+      "Imagenes_Pueblos/Chihuahua/Batopilas/Batopilas 8.jpg"
+    ]
+  },
+  "colima": {
+    "comala": [
+      "Imagenes_Pueblos/Colima/Comala/Comala 1.jpg",
+      "Imagenes_Pueblos/Colima/Comala/Comala 10.jpg",
+      "Imagenes_Pueblos/Colima/Comala/Comala 11.jpg",
+      "Imagenes_Pueblos/Colima/Comala/Comala 2.jpg",
+      "Imagenes_Pueblos/Colima/Comala/Comala 3.jpg",
+      "Imagenes_Pueblos/Colima/Comala/Comala 4.jpg",
+      "Imagenes_Pueblos/Colima/Comala/Comala 5.jpg",
+      "Imagenes_Pueblos/Colima/Comala/Comala 6.jpg",
+      "Imagenes_Pueblos/Colima/Comala/Comala 7.jpg",
+      "Imagenes_Pueblos/Colima/Comala/Comala 8.jpg",
+      "Imagenes_Pueblos/Colima/Comala/Comala 9.jpg"
+    ]
+  },
+  "tabasco": {
+    "teapa": [
+      "Imagenes_Pueblos/Tabasco/Teapa/Teapa 1.jpeg",
+      "Imagenes_Pueblos/Tabasco/Teapa/Teapa 2.jpeg",
+      "Imagenes_Pueblos/Tabasco/Teapa/Teapa 3.jpg"
+    ],
+    "tapijulapa": [
+      "Imagenes_Pueblos/Tabasco/Tapijulapa/Tapijulapa 1.jpg",
+      "Imagenes_Pueblos/Tabasco/Tapijulapa/Tapijulapa 10.jpg",
+      "Imagenes_Pueblos/Tabasco/Tapijulapa/Tapijulapa 11.jpg",
+      "Imagenes_Pueblos/Tabasco/Tapijulapa/Tapijulapa 12.jpg",
+      "Imagenes_Pueblos/Tabasco/Tapijulapa/Tapijulapa 13.jpg",
+      "Imagenes_Pueblos/Tabasco/Tapijulapa/Tapijulapa 2.jpg",
+      "Imagenes_Pueblos/Tabasco/Tapijulapa/Tapijulapa 3.jpg",
+      "Imagenes_Pueblos/Tabasco/Tapijulapa/Tapijulapa 4.jpg",
+      "Imagenes_Pueblos/Tabasco/Tapijulapa/Tapijulapa 5.jpg",
+      "Imagenes_Pueblos/Tabasco/Tapijulapa/Tapijulapa 6.jpg",
+      "Imagenes_Pueblos/Tabasco/Tapijulapa/Tapijulapa 7.jpg",
+      "Imagenes_Pueblos/Tabasco/Tapijulapa/Tapijulapa 8.jpg",
+      "Imagenes_Pueblos/Tabasco/Tapijulapa/Tapijulapa 9.jpg"
+    ],
+    "frontera": [
+      "Imagenes_Pueblos/Tabasco/Frontera/Frontera 1.jpeg",
+      "Imagenes_Pueblos/Tabasco/Frontera/Frontera 2.jpg",
+      "Imagenes_Pueblos/Tabasco/Frontera/Frontera 3.jpeg",
+      "Imagenes_Pueblos/Tabasco/Frontera/Frontera 4.jpg",
+      "Imagenes_Pueblos/Tabasco/Frontera/Frontera 5.jpg",
+      "Imagenes_Pueblos/Tabasco/Frontera/Frontera 6.jpg"
+    ]
+  },
+  "zacatecas": {
+    "pinos": [
+      "Imagenes_Pueblos/Zacatecas/Pinos/Pinos 1.jpg",
+      "Imagenes_Pueblos/Zacatecas/Pinos/Pinos 2.jpg",
+      "Imagenes_Pueblos/Zacatecas/Pinos/Pinos 3.jpg",
+      "Imagenes_Pueblos/Zacatecas/Pinos/Pinos 4.jpg"
+    ],
+    "jerez": [
+      "Imagenes_Pueblos/Zacatecas/Jerez/Jerez 1.jpg",
+      "Imagenes_Pueblos/Zacatecas/Jerez/Jerez 2.jpg",
+      "Imagenes_Pueblos/Zacatecas/Jerez/Jerez 3.jpg",
+      "Imagenes_Pueblos/Zacatecas/Jerez/Jerez 4.jpg",
+      "Imagenes_Pueblos/Zacatecas/Jerez/Jerez 5.jpg",
+      "Imagenes_Pueblos/Zacatecas/Jerez/Jerez 6.jpg"
+    ],
+    "guadalupe": [
+      "Imagenes_Pueblos/Zacatecas/Guadalupe/Guadalupe 1.jpg",
+      "Imagenes_Pueblos/Zacatecas/Guadalupe/Guadalupe 2.jpg",
+      "Imagenes_Pueblos/Zacatecas/Guadalupe/Guadalupe 3.jpg",
+      "Imagenes_Pueblos/Zacatecas/Guadalupe/Guadalupe 4.jpg",
+      "Imagenes_Pueblos/Zacatecas/Guadalupe/Guadalupe 5.jpg",
+      "Imagenes_Pueblos/Zacatecas/Guadalupe/Guadalupe 6.jpg",
+      "Imagenes_Pueblos/Zacatecas/Guadalupe/Guadalupe 7.jpg",
+      "Imagenes_Pueblos/Zacatecas/Guadalupe/Guadalupe 8.webp"
+    ],
+    "nochistlan": [
+      "Imagenes_Pueblos/Zacatecas/Nochistlán/Nochistlán 1.jpg",
+      "Imagenes_Pueblos/Zacatecas/Nochistlán/Nochistlán 2.jpg",
+      "Imagenes_Pueblos/Zacatecas/Nochistlán/Nochistlán 3.jpg",
+      "Imagenes_Pueblos/Zacatecas/Nochistlán/Nochistlán 4.jpg",
+      "Imagenes_Pueblos/Zacatecas/Nochistlán/Nochistlán 5.jpg",
+      "Imagenes_Pueblos/Zacatecas/Nochistlán/Nochistlán 6.jpg"
+    ]
+  },
+  "sanluispotosi": {
+    "ciudaddelmaiz": [
+      "Imagenes_Pueblos/SanLuisPotosi/Ciudad del Maíz/Ciudad del Maíz 1.jpg",
+      "Imagenes_Pueblos/SanLuisPotosi/Ciudad del Maíz/Ciudad del Maíz 2.jpg",
+      "Imagenes_Pueblos/SanLuisPotosi/Ciudad del Maíz/Ciudad del Maíz 3.jpg",
+      "Imagenes_Pueblos/SanLuisPotosi/Ciudad del Maíz/Ciudad del Maíz 4.jpg",
+      "Imagenes_Pueblos/SanLuisPotosi/Ciudad del Maíz/Ciudad del Maíz 5.jpg",
+      "Imagenes_Pueblos/SanLuisPotosi/Ciudad del Maíz/Ciudad del Maíz 6.jpg",
+      "Imagenes_Pueblos/SanLuisPotosi/Ciudad del Maíz/Ciudad del Maíz 7.jpg",
+      "Imagenes_Pueblos/SanLuisPotosi/Ciudad del Maíz/Ciudad del Maíz 8.jpeg"
+    ],
+    "realdecatorce": [
+      "Imagenes_Pueblos/SanLuisPotosi/Real de Catorce/Real de Catorce 1.jpg",
+      "Imagenes_Pueblos/SanLuisPotosi/Real de Catorce/Real de Catorce 2.jpg",
+      "Imagenes_Pueblos/SanLuisPotosi/Real de Catorce/Real de Catorce 3.jpg",
+      "Imagenes_Pueblos/SanLuisPotosi/Real de Catorce/Real de Catorce 4.jpg",
+      "Imagenes_Pueblos/SanLuisPotosi/Real de Catorce/Real de Catorce 5.jpg",
+      "Imagenes_Pueblos/SanLuisPotosi/Real de Catorce/Real de Catorce 6.jpg",
+      "Imagenes_Pueblos/SanLuisPotosi/Real de Catorce/Real de Catorce 7.jpg"
+    ],
+    "aquismon": [
+      "Imagenes_Pueblos/SanLuisPotosi/Aquismón/Aquismón 1.jpg",
+      "Imagenes_Pueblos/SanLuisPotosi/Aquismón/Aquismón 2.jpg",
+      "Imagenes_Pueblos/SanLuisPotosi/Aquismón/Aquismón 3.jpg",
+      "Imagenes_Pueblos/SanLuisPotosi/Aquismón/Aquismón 4.jpg",
+      "Imagenes_Pueblos/SanLuisPotosi/Aquismón/Aquismón 5.jpg",
+      "Imagenes_Pueblos/SanLuisPotosi/Aquismón/Aquismón 6.png",
+      "Imagenes_Pueblos/SanLuisPotosi/Aquismón/Aquismón 7.jpg"
+    ]
+  },
+  "yucatan": {
+    "espita": [
+      "Imagenes_Pueblos/Yucatan/Espita/Espita 1.jpg",
+      "Imagenes_Pueblos/Yucatan/Espita/Espita 2.jpg",
+      "Imagenes_Pueblos/Yucatan/Espita/Espita 3.webp",
+      "Imagenes_Pueblos/Yucatan/Espita/Espita 4.jpg"
+    ],
+    "valladolid": [
+      "Imagenes_Pueblos/Yucatan/Valladolid/Valladolid 1.jpg",
+      "Imagenes_Pueblos/Yucatan/Valladolid/Valladolid 2.jpg",
+      "Imagenes_Pueblos/Yucatan/Valladolid/Valladolid 3.jpg",
+      "Imagenes_Pueblos/Yucatan/Valladolid/Valladolid 4.jpg",
+      "Imagenes_Pueblos/Yucatan/Valladolid/Valladolid 5.jpg",
+      "Imagenes_Pueblos/Yucatan/Valladolid/Valladolid 6.jpg",
+      "Imagenes_Pueblos/Yucatan/Valladolid/Valladolid 7.jpg",
+      "Imagenes_Pueblos/Yucatan/Valladolid/Valladolid 8.jpg"
+    ],
+    "izamal": [
+      "Imagenes_Pueblos/Yucatan/Izamal/Izamal 1.jpg",
+      "Imagenes_Pueblos/Yucatan/Izamal/Izamal 2.jpg",
+      "Imagenes_Pueblos/Yucatan/Izamal/Izamal 3.png",
+      "Imagenes_Pueblos/Yucatan/Izamal/Izamal 4.webp"
+    ]
+  },
+  "ciudaddemexico": {},
+  "puebla": {
+    "atlixco": [
+      "Imagenes_Pueblos/Puebla/Atlixco/Atlixco 1.jpg",
+      "Imagenes_Pueblos/Puebla/Atlixco/Atlixco 2.jpg",
+      "Imagenes_Pueblos/Puebla/Atlixco/Atlixco 3.jpg",
+      "Imagenes_Pueblos/Puebla/Atlixco/Atlixco 4.jpg",
+      "Imagenes_Pueblos/Puebla/Atlixco/Atlixco 5.jpg",
+      "Imagenes_Pueblos/Puebla/Atlixco/Atlixco 6.jpg",
+      "Imagenes_Pueblos/Puebla/Atlixco/Atlixco 7.jpg"
+    ],
+    "cholula": [
+      "Imagenes_Pueblos/Puebla/Cholula/Cholula 1.jpg",
+      "Imagenes_Pueblos/Puebla/Cholula/Cholula 2.jpg",
+      "Imagenes_Pueblos/Puebla/Cholula/Cholula 3.jpg",
+      "Imagenes_Pueblos/Puebla/Cholula/Cholula 4.png",
+      "Imagenes_Pueblos/Puebla/Cholula/Cholula 5.jpg",
+      "Imagenes_Pueblos/Puebla/Cholula/Cholula 6.jpg"
+    ],
+    "chignahuapan": [
+      "Imagenes_Pueblos/Puebla/Chignahuapan/Chignahuapan 1.jpg",
+      "Imagenes_Pueblos/Puebla/Chignahuapan/Chignahuapan 2.jpg",
+      "Imagenes_Pueblos/Puebla/Chignahuapan/Chignahuapan 3.jpg",
+      "Imagenes_Pueblos/Puebla/Chignahuapan/Chignahuapan 4.jpg",
+      "Imagenes_Pueblos/Puebla/Chignahuapan/Chignahuapan 5.jpg",
+      "Imagenes_Pueblos/Puebla/Chignahuapan/Chignahuapan 6.jpg",
+      "Imagenes_Pueblos/Puebla/Chignahuapan/Chignahuapan 7.jpg"
+    ]
+  },
+  "chiapas": {
+    "chiapadecorzo": [
+      "Imagenes_Pueblos/Chiapas/Chiapa de Corzo/Corzo 1.jpg",
+      "Imagenes_Pueblos/Chiapas/Chiapa de Corzo/Corzo 2.jpg",
+      "Imagenes_Pueblos/Chiapas/Chiapa de Corzo/Corzo 3.jpg",
+      "Imagenes_Pueblos/Chiapas/Chiapa de Corzo/Corzo 4.jpg",
+      "Imagenes_Pueblos/Chiapas/Chiapa de Corzo/Corzo 5.jpg",
+      "Imagenes_Pueblos/Chiapas/Chiapa de Corzo/Corzo 6.jpg",
+      "Imagenes_Pueblos/Chiapas/Chiapa de Corzo/Corzo 7.jpg",
+      "Imagenes_Pueblos/Chiapas/Chiapa de Corzo/Corzo 8.jpg"
+    ],
+    "sancristobaldelascasas": [
+      "Imagenes_Pueblos/Chiapas/San Cristóbal de las Casas/San Cristóbal 1.jpg",
+      "Imagenes_Pueblos/Chiapas/San Cristóbal de las Casas/San Cristóbal 2.jpg",
+      "Imagenes_Pueblos/Chiapas/San Cristóbal de las Casas/San Cristóbal 3.jpg",
+      "Imagenes_Pueblos/Chiapas/San Cristóbal de las Casas/San Cristóbal 4.jpg",
+      "Imagenes_Pueblos/Chiapas/San Cristóbal de las Casas/San Cristóbal 5.jpg",
+      "Imagenes_Pueblos/Chiapas/San Cristóbal de las Casas/San Cristóbal 6.jpg",
+      "Imagenes_Pueblos/Chiapas/San Cristóbal de las Casas/San Cristóbal 7.jpg",
+      "Imagenes_Pueblos/Chiapas/San Cristóbal de las Casas/San Cristóbal 8.jpg"
+    ],
+    "palenque": [
+      "Imagenes_Pueblos/Chiapas/Palenque/Palenque 1.jpg",
+      "Imagenes_Pueblos/Chiapas/Palenque/Palenque 2.jpg",
+      "Imagenes_Pueblos/Chiapas/Palenque/Palenque 3.jpg",
+      "Imagenes_Pueblos/Chiapas/Palenque/Palenque 5.jpg",
+      "Imagenes_Pueblos/Chiapas/Palenque/Palenque 6.jpg",
+      "Imagenes_Pueblos/Chiapas/Palenque/Palenque 7.jpg",
+      "Imagenes_Pueblos/Chiapas/Palenque/Palenque 8.jpg"
+    ]
+  },
+  "bajacaliforniasur": {
+    "loreto": [
+      "Imagenes_Pueblos/BajaCaliforniaSur/Loreto/Loreto 2.jpg",
+      "Imagenes_Pueblos/BajaCaliforniaSur/Loreto/Loreto 3.png",
+      "Imagenes_Pueblos/BajaCaliforniaSur/Loreto/Loreto 4.jpg",
+      "Imagenes_Pueblos/BajaCaliforniaSur/Loreto/Loreto 6.jpg",
+      "Imagenes_Pueblos/BajaCaliforniaSur/Loreto/Loreto 7.jpg"
+    ],
+    "todossantos": [
+      "Imagenes_Pueblos/BajaCaliforniaSur/Todos Santos/Santos 1.jpg",
+      "Imagenes_Pueblos/BajaCaliforniaSur/Todos Santos/Santos 2.png",
+      "Imagenes_Pueblos/BajaCaliforniaSur/Todos Santos/Santos 5.jpg",
+      "Imagenes_Pueblos/BajaCaliforniaSur/Todos Santos/Santos 6.jpg",
+      "Imagenes_Pueblos/BajaCaliforniaSur/Todos Santos/Santos 7.jpg"
+    ],
+    "santarosalia": [
+      "Imagenes_Pueblos/BajaCaliforniaSur/Santa Rosalía/Rosalía 1.jpeg",
+      "Imagenes_Pueblos/BajaCaliforniaSur/Santa Rosalía/Rosalía 2.jpg",
+      "Imagenes_Pueblos/BajaCaliforniaSur/Santa Rosalía/Rosalía 3.jpg",
+      "Imagenes_Pueblos/BajaCaliforniaSur/Santa Rosalía/Rosalía 4.jpeg",
+      "Imagenes_Pueblos/BajaCaliforniaSur/Santa Rosalía/Rosalía 5.jpg",
+      "Imagenes_Pueblos/BajaCaliforniaSur/Santa Rosalía/Rosalía 6.jpeg",
+      "Imagenes_Pueblos/BajaCaliforniaSur/Santa Rosalía/Rosalía 7.jpeg",
+      "Imagenes_Pueblos/BajaCaliforniaSur/Santa Rosalía/Rosalía 8.jpeg",
+      "Imagenes_Pueblos/BajaCaliforniaSur/Santa Rosalía/Rosalía 9.jpg"
+    ]
+  },
+  "hidalgo": {
+    "mineraldelchico": [
+      "Imagenes_Pueblos/Hidalgo/Mineral del Chico/Mineral del Chico 1.jpg",
+      "Imagenes_Pueblos/Hidalgo/Mineral del Chico/Mineral del Chico 2.jpg",
+      "Imagenes_Pueblos/Hidalgo/Mineral del Chico/Mineral del Chico 3.jpg",
+      "Imagenes_Pueblos/Hidalgo/Mineral del Chico/Mineral del Chico 4.jpg",
+      "Imagenes_Pueblos/Hidalgo/Mineral del Chico/Mineral del Chico 5.jpg",
+      "Imagenes_Pueblos/Hidalgo/Mineral del Chico/Mineral del Chico 6.jpg"
+    ],
+    "zempoala": [
+      "Imagenes_Pueblos/Hidalgo/Zempoala/Zempoala 1.jpg",
+      "Imagenes_Pueblos/Hidalgo/Zempoala/Zempoala 2.jpg",
+      "Imagenes_Pueblos/Hidalgo/Zempoala/Zempoala 3.jpg",
+      "Imagenes_Pueblos/Hidalgo/Zempoala/Zempoala 4.jpg",
+      "Imagenes_Pueblos/Hidalgo/Zempoala/Zempoala 5.jpg",
+      "Imagenes_Pueblos/Hidalgo/Zempoala/Zempoala 6.jpg",
+      "Imagenes_Pueblos/Hidalgo/Zempoala/Zempoala 7.jpg"
+    ],
+    "huascadeocampo": [
+      "Imagenes_Pueblos/Hidalgo/Huasca de Ocampo/Huasca de Ocampo 1.jpg",
+      "Imagenes_Pueblos/Hidalgo/Huasca de Ocampo/Huasca de Ocampo 2.jpg",
+      "Imagenes_Pueblos/Hidalgo/Huasca de Ocampo/Huasca de Ocampo 3.jpg",
+      "Imagenes_Pueblos/Hidalgo/Huasca de Ocampo/Huasca de Ocampo 4.jpg",
+      "Imagenes_Pueblos/Hidalgo/Huasca de Ocampo/Huasca de Ocampo 5.jpg",
+      "Imagenes_Pueblos/Hidalgo/Huasca de Ocampo/Huasca de Ocampo 6.jpg"
+    ],
+    "realdelmonte": [
+      "Imagenes_Pueblos/Hidalgo/Real del Monte/Real del Monte 1.jpg",
+      "Imagenes_Pueblos/Hidalgo/Real del Monte/Real del Monte 2.jpg",
+      "Imagenes_Pueblos/Hidalgo/Real del Monte/Real del Monte 3.jpg",
+      "Imagenes_Pueblos/Hidalgo/Real del Monte/Real del Monte 4.jpg",
+      "Imagenes_Pueblos/Hidalgo/Real del Monte/Real del Monte 5.jpg"
+    ],
+    "metztitlan": [
+      "Imagenes_Pueblos/Hidalgo/Metztitlán/Metztitlán 1.jpeg",
+      "Imagenes_Pueblos/Hidalgo/Metztitlán/Metztitlán 2.jpeg",
+      "Imagenes_Pueblos/Hidalgo/Metztitlán/Metztitlán 3.jpeg",
+      "Imagenes_Pueblos/Hidalgo/Metztitlán/Metztitlán 4.jpeg",
+      "Imagenes_Pueblos/Hidalgo/Metztitlán/Metztitlán 5.jpg"
+    ],
+    "huichapan": [
+      "Imagenes_Pueblos/Hidalgo/Huichapan/Huichapan 2.jpg",
+      "Imagenes_Pueblos/Hidalgo/Huichapan/Huichapan 3.jpg",
+      "Imagenes_Pueblos/Hidalgo/Huichapan/Huichapan 4.jpg"
+    ]
+  },
+  "estadodemexico": {
+    "eloro": [
+      "Imagenes_Pueblos/EstadoDeMexico/El Oro/El Oro 1.jpg",
+      "Imagenes_Pueblos/EstadoDeMexico/El Oro/El Oro 2.jpg",
+      "Imagenes_Pueblos/EstadoDeMexico/El Oro/El Oro 3.jpg",
+      "Imagenes_Pueblos/EstadoDeMexico/El Oro/El Oro 4.jpg",
+      "Imagenes_Pueblos/EstadoDeMexico/El Oro/El Oro 5.jpg",
+      "Imagenes_Pueblos/EstadoDeMexico/El Oro/El Oro 6.jpg",
+      "Imagenes_Pueblos/EstadoDeMexico/El Oro/El Oro 7.jpg",
+      "Imagenes_Pueblos/EstadoDeMexico/El Oro/El Oro 8.jpg",
+      "Imagenes_Pueblos/EstadoDeMexico/El Oro/El Oro 9.jpg"
+    ],
+    "ixtapandelasal": [
+      "Imagenes_Pueblos/EstadoDeMexico/Ixtapan de la Sal/Ixtapan de la Sal 1.jpg",
+      "Imagenes_Pueblos/EstadoDeMexico/Ixtapan de la Sal/Ixtapan de la Sal 2.jpg",
+      "Imagenes_Pueblos/EstadoDeMexico/Ixtapan de la Sal/Ixtapan de la Sal 4.jpg",
+      "Imagenes_Pueblos/EstadoDeMexico/Ixtapan de la Sal/Ixtapan de la Sal 5.jpg"
+    ],
+    "metepec": [
+      "Imagenes_Pueblos/EstadoDeMexico/Metepec/Metepec 2.jpg",
+      "Imagenes_Pueblos/EstadoDeMexico/Metepec/Metepec 4.jpg",
+      "Imagenes_Pueblos/EstadoDeMexico/Metepec/Metepec 5.jpg",
+      "Imagenes_Pueblos/EstadoDeMexico/Metepec/Metepec 6.jpg",
+      "Imagenes_Pueblos/EstadoDeMexico/Metepec/Metepec 7.webp",
+      "Imagenes_Pueblos/EstadoDeMexico/Metepec/Metepec 8.jpg"
+    ],
+    "jilotepec": [
+      "Imagenes_Pueblos/EstadoDeMexico/Jilotepec/Jilotepec 1.jpg",
+      "Imagenes_Pueblos/EstadoDeMexico/Jilotepec/Jilotepec 2.jpg",
+      "Imagenes_Pueblos/EstadoDeMexico/Jilotepec/Jilotepec 3.jpg",
+      "Imagenes_Pueblos/EstadoDeMexico/Jilotepec/Jilotepec 4.jpg",
+      "Imagenes_Pueblos/EstadoDeMexico/Jilotepec/Jilotepec 5.jpg",
+      "Imagenes_Pueblos/EstadoDeMexico/Jilotepec/Jilotepec 6.jpg"
+    ],
+    "malinalco": [
+      "Imagenes_Pueblos/EstadoDeMexico/Malinalco/Malinalco 6.jpg"
+    ],
+    "aculco": [
+      "Imagenes_Pueblos/EstadoDeMexico/Aculco/Aculco 1.jpg",
+      "Imagenes_Pueblos/EstadoDeMexico/Aculco/Aculco 2.jpg",
+      "Imagenes_Pueblos/EstadoDeMexico/Aculco/Aculco 3.jpg",
+      "Imagenes_Pueblos/EstadoDeMexico/Aculco/Aculco 4.jpg",
+      "Imagenes_Pueblos/EstadoDeMexico/Aculco/Aculco 5.jpg",
+      "Imagenes_Pueblos/EstadoDeMexico/Aculco/Aculco 6.jpg",
+      "Imagenes_Pueblos/EstadoDeMexico/Aculco/Aculco 7.jpg",
+      "Imagenes_Pueblos/EstadoDeMexico/Aculco/Aculco 8.jpg"
+    ]
+  },
+  "queretaro": {
+    "pinaldeamoles": [
+      "Imagenes_Pueblos/Queretaro/Pinal de Amoles/Pinal de Amoles 1.jpg",
+      "Imagenes_Pueblos/Queretaro/Pinal de Amoles/Pinal de Amoles 10.jpg",
+      "Imagenes_Pueblos/Queretaro/Pinal de Amoles/Pinal de Amoles 11.jpg",
+      "Imagenes_Pueblos/Queretaro/Pinal de Amoles/Pinal de Amoles 2.jpg",
+      "Imagenes_Pueblos/Queretaro/Pinal de Amoles/Pinal de Amoles 3.jpg",
+      "Imagenes_Pueblos/Queretaro/Pinal de Amoles/Pinal de Amoles 4.jpg",
+      "Imagenes_Pueblos/Queretaro/Pinal de Amoles/Pinal de Amoles 5.jpg",
+      "Imagenes_Pueblos/Queretaro/Pinal de Amoles/Pinal de Amoles 6.jpg",
+      "Imagenes_Pueblos/Queretaro/Pinal de Amoles/Pinal de Amoles 7.jpg",
+      "Imagenes_Pueblos/Queretaro/Pinal de Amoles/Pinal de Amoles 8.jpg",
+      "Imagenes_Pueblos/Queretaro/Pinal de Amoles/Pinal de Amoles 9.jpg"
+    ],
+    "bernal": [
+      "Imagenes_Pueblos/Queretaro/Bernal/Bernal 1.jpg",
+      "Imagenes_Pueblos/Queretaro/Bernal/Bernal 2.jpg",
+      "Imagenes_Pueblos/Queretaro/Bernal/Bernal 3.jpg",
+      "Imagenes_Pueblos/Queretaro/Bernal/Bernal 4.jpg",
+      "Imagenes_Pueblos/Queretaro/Bernal/Bernal 5.jpg",
+      "Imagenes_Pueblos/Queretaro/Bernal/Bernal 6.jpg",
+      "Imagenes_Pueblos/Queretaro/Bernal/Bernal 7.webp"
+    ],
+    "tequisquiapan": [
+      "Imagenes_Pueblos/Queretaro/Tequisquiapan/Tequisquiapan 1.jpg",
+      "Imagenes_Pueblos/Queretaro/Tequisquiapan/Tequisquiapan 2.jpg",
+      "Imagenes_Pueblos/Queretaro/Tequisquiapan/Tequisquiapan 3.jpg",
+      "Imagenes_Pueblos/Queretaro/Tequisquiapan/Tequisquiapan 4.jpg",
+      "Imagenes_Pueblos/Queretaro/Tequisquiapan/Tequisquiapan 5.jpg",
+      "Imagenes_Pueblos/Queretaro/Tequisquiapan/Tequisquiapan 6.jpg",
+      "Imagenes_Pueblos/Queretaro/Tequisquiapan/Tequisquiapan 7.jpg"
+    ],
+    "cadereyta": [
+      "Imagenes_Pueblos/Queretaro/Cadereyta/Cadereyta 1.png",
+      "Imagenes_Pueblos/Queretaro/Cadereyta/Cadereyta 2.png",
+      "Imagenes_Pueblos/Queretaro/Cadereyta/Cadereyta 3.png",
+      "Imagenes_Pueblos/Queretaro/Cadereyta/Cadereyta 4.jpg",
+      "Imagenes_Pueblos/Queretaro/Cadereyta/Cadereyta 5.webp",
+      "Imagenes_Pueblos/Queretaro/Cadereyta/Cadereyta 6.jpg"
+    ],
+    "amealco": [
+      "Imagenes_Pueblos/Queretaro/Amealco/Amealco 1.jpg",
+      "Imagenes_Pueblos/Queretaro/Amealco/Amealco 2.jpg",
+      "Imagenes_Pueblos/Queretaro/Amealco/Amealco 3.jpg",
+      "Imagenes_Pueblos/Queretaro/Amealco/Amealco 4.jpg",
+      "Imagenes_Pueblos/Queretaro/Amealco/Amealco 5.jpg",
+      "Imagenes_Pueblos/Queretaro/Amealco/Amealco 6.jpg",
+      "Imagenes_Pueblos/Queretaro/Amealco/Amealco 7.jpg"
+    ],
+    "jalpandeserra": [
+      "Imagenes_Pueblos/Queretaro/Jalpan de Serra/Jalpan de Serra 1.jpg",
+      "Imagenes_Pueblos/Queretaro/Jalpan de Serra/Jalpan de Serra 2.jpg",
+      "Imagenes_Pueblos/Queretaro/Jalpan de Serra/Jalpan de Serra 3.jpg",
+      "Imagenes_Pueblos/Queretaro/Jalpan de Serra/Jalpan de Serra 4.jpg",
+      "Imagenes_Pueblos/Queretaro/Jalpan de Serra/Jalpan de Serra 5.jpg",
+      "Imagenes_Pueblos/Queretaro/Jalpan de Serra/Jalpan de Serra 6.jpg"
+    ]
+  },
+  "aguascalientes": {
+    "calvillo": [
+      "Imagenes_Pueblos/Aguascalientes/Calvillo/Calvillo 1.jpg",
+      "Imagenes_Pueblos/Aguascalientes/Calvillo/Calvillo 2.jpg",
+      "Imagenes_Pueblos/Aguascalientes/Calvillo/Calvillo 3.jpg",
+      "Imagenes_Pueblos/Aguascalientes/Calvillo/Calvillo 4.jpg",
+      "Imagenes_Pueblos/Aguascalientes/Calvillo/Calvillo 5.jpg"
+    ],
+    "pabellondehidalgo": [
+      "Imagenes_Pueblos/Aguascalientes/Pabellón de Hidalgo/Pabellón 1.jpg",
+      "Imagenes_Pueblos/Aguascalientes/Pabellón de Hidalgo/Pabellón 2.jpg",
+      "Imagenes_Pueblos/Aguascalientes/Pabellón de Hidalgo/Pabellón 3.jpg",
+      "Imagenes_Pueblos/Aguascalientes/Pabellón de Hidalgo/Pabellón 4.jpg",
+      "Imagenes_Pueblos/Aguascalientes/Pabellón de Hidalgo/Pabellón 5.jpg",
+      "Imagenes_Pueblos/Aguascalientes/Pabellón de Hidalgo/Pabellón 6.jpg",
+      "Imagenes_Pueblos/Aguascalientes/Pabellón de Hidalgo/Pabellón 7.jpg"
+    ],
+    "realdeasientos": [
+      "Imagenes_Pueblos/Aguascalientes/Real de Asientos/Real 1.jpg",
+      "Imagenes_Pueblos/Aguascalientes/Real de Asientos/Real 2.jpg",
+      "Imagenes_Pueblos/Aguascalientes/Real de Asientos/Real 3.jpg",
+      "Imagenes_Pueblos/Aguascalientes/Real de Asientos/Real 4.jpg",
+      "Imagenes_Pueblos/Aguascalientes/Real de Asientos/Real 5.jpg",
+      "Imagenes_Pueblos/Aguascalientes/Real de Asientos/Real 6.jpg",
+      "Imagenes_Pueblos/Aguascalientes/Real de Asientos/Real 7.jpg"
+    ]
+  },
+  "campeche": {
+    "islaaguada": [
+      "Imagenes_Pueblos/Campeche/Isla Aguada/Aguada 1.jpg",
+      "Imagenes_Pueblos/Campeche/Isla Aguada/Aguada 2.jpg",
+      "Imagenes_Pueblos/Campeche/Isla Aguada/Aguada 3.jpg",
+      "Imagenes_Pueblos/Campeche/Isla Aguada/Aguada 4.jpg",
+      "Imagenes_Pueblos/Campeche/Isla Aguada/Aguada 5.jpg",
+      "Imagenes_Pueblos/Campeche/Isla Aguada/Aguada 6.jpg"
+    ],
+    "palizada": [
+      "Imagenes_Pueblos/Campeche/Palizada/Palizada 1.jpg",
+      "Imagenes_Pueblos/Campeche/Palizada/Palizada 2.jpg",
+      "Imagenes_Pueblos/Campeche/Palizada/Palizada 3.jpg",
+      "Imagenes_Pueblos/Campeche/Palizada/Palizada 4.jpg",
+      "Imagenes_Pueblos/Campeche/Palizada/Palizada 5.jpg",
+      "Imagenes_Pueblos/Campeche/Palizada/Palizada 6.jpg",
+      "Imagenes_Pueblos/Campeche/Palizada/Palizada 7.jpg",
+      "Imagenes_Pueblos/Campeche/Palizada/Palizada 8.jpg"
+    ],
+    "candelaria": [
+      "Imagenes_Pueblos/Campeche/Candelaria/Candelaria 1.jpg",
+      "Imagenes_Pueblos/Campeche/Candelaria/Candelaria 2.jpg",
+      "Imagenes_Pueblos/Campeche/Candelaria/Candelaria 3.jpg",
+      "Imagenes_Pueblos/Campeche/Candelaria/Candelaria 4.jpg",
+      "Imagenes_Pueblos/Campeche/Candelaria/Candelaria 5.jpg",
+      "Imagenes_Pueblos/Campeche/Candelaria/Candelaria 6.jpg"
+    ]
+  },
+  "sinaloa": {
+    "elfuerte": [
+      "Imagenes_Pueblos/Sinaloa/El Fuerte/El Fuerte 1.jpg",
+      "Imagenes_Pueblos/Sinaloa/El Fuerte/El Fuerte 10.jpg",
+      "Imagenes_Pueblos/Sinaloa/El Fuerte/El Fuerte 2.jpg",
+      "Imagenes_Pueblos/Sinaloa/El Fuerte/El Fuerte 3.jpg",
+      "Imagenes_Pueblos/Sinaloa/El Fuerte/El Fuerte 4.jpg",
+      "Imagenes_Pueblos/Sinaloa/El Fuerte/El Fuerte 5.jpg",
+      "Imagenes_Pueblos/Sinaloa/El Fuerte/El Fuerte 6.jpg",
+      "Imagenes_Pueblos/Sinaloa/El Fuerte/El Fuerte 7.jpg",
+      "Imagenes_Pueblos/Sinaloa/El Fuerte/El Fuerte 8.jpg",
+      "Imagenes_Pueblos/Sinaloa/El Fuerte/El Fuerte 9.jpg"
+    ],
+    "elrosario": [
+      "Imagenes_Pueblos/Sinaloa/El Rosario/El Rosario 1.jpg",
+      "Imagenes_Pueblos/Sinaloa/El Rosario/El Rosario 2.jpg",
+      "Imagenes_Pueblos/Sinaloa/El Rosario/El Rosario 3.jpg",
+      "Imagenes_Pueblos/Sinaloa/El Rosario/El Rosario 4.jpg",
+      "Imagenes_Pueblos/Sinaloa/El Rosario/El Rosario 5.jpg",
+      "Imagenes_Pueblos/Sinaloa/El Rosario/El Rosario 6.jpg"
+    ],
+    "cosala": [
+      "Imagenes_Pueblos/Sinaloa/Cosalá/Cosalá 1.jpg",
+      "Imagenes_Pueblos/Sinaloa/Cosalá/Cosalá 2.jpg",
+      "Imagenes_Pueblos/Sinaloa/Cosalá/Cosalá 3.jpg",
+      "Imagenes_Pueblos/Sinaloa/Cosalá/Cosalá 4.jpg",
+      "Imagenes_Pueblos/Sinaloa/Cosalá/Cosalá 5.jpg",
+      "Imagenes_Pueblos/Sinaloa/Cosalá/Cosalá 6.jpg",
+      "Imagenes_Pueblos/Sinaloa/Cosalá/Cosalá 7.jpg"
+    ],
+    "mocorito": [
+      "Imagenes_Pueblos/Sinaloa/Mocorito/Mocorito 1.jpg",
+      "Imagenes_Pueblos/Sinaloa/Mocorito/Mocorito 10.webp",
+      "Imagenes_Pueblos/Sinaloa/Mocorito/Mocorito 2.jpg",
+      "Imagenes_Pueblos/Sinaloa/Mocorito/Mocorito 3.jpg",
+      "Imagenes_Pueblos/Sinaloa/Mocorito/Mocorito 4.jpg",
+      "Imagenes_Pueblos/Sinaloa/Mocorito/Mocorito 5.jpg",
+      "Imagenes_Pueblos/Sinaloa/Mocorito/Mocorito 6.jpg",
+      "Imagenes_Pueblos/Sinaloa/Mocorito/Mocorito 7.jpg",
+      "Imagenes_Pueblos/Sinaloa/Mocorito/Mocorito 8.jpg",
+      "Imagenes_Pueblos/Sinaloa/Mocorito/Mocorito 9.jpg"
+    ]
+  },
+  "bajacalifornia": {
+    "tecate": [
+      "Imagenes_Pueblos/BajaCalifornia/Tecate/Tecate 1.jpg",
+      "Imagenes_Pueblos/BajaCalifornia/Tecate/Tecate 3.jpg",
+      "Imagenes_Pueblos/BajaCalifornia/Tecate/Tecate 5.jpg",
+      "Imagenes_Pueblos/BajaCalifornia/Tecate/Tecate 6.jpg",
+      "Imagenes_Pueblos/BajaCalifornia/Tecate/Tecate 7.jpg",
+      "Imagenes_Pueblos/BajaCalifornia/Tecate/Tecate 8.jpg",
+      "Imagenes_Pueblos/BajaCalifornia/Tecate/Tecate 9.jpg"
+    ]
+  },
+  "tlaxcala": {
+    "tlaxco": [
+      "Imagenes_Pueblos/Tlaxcala/Tlaxco/Tlaxco 1.jpg",
+      "Imagenes_Pueblos/Tlaxcala/Tlaxco/Tlaxco 2.jpg",
+      "Imagenes_Pueblos/Tlaxcala/Tlaxco/Tlaxco 3.jpg",
+      "Imagenes_Pueblos/Tlaxcala/Tlaxco/Tlaxco 4.jpg"
+    ],
+    "huamantla": [
+      "Imagenes_Pueblos/Tlaxcala/Huamantla/Huamantla 1.jpg",
+      "Imagenes_Pueblos/Tlaxcala/Huamantla/Huamantla 2.jpg",
+      "Imagenes_Pueblos/Tlaxcala/Huamantla/Huamantla 3.jpg",
+      "Imagenes_Pueblos/Tlaxcala/Huamantla/Huamantla 4.jpg"
+    ],
+    "ixtenco": [
+      "Imagenes_Pueblos/Tlaxcala/Ixtenco/Ixtenco 1.jpg",
+      "Imagenes_Pueblos/Tlaxcala/Ixtenco/Ixtenco 2.jpg",
+      "Imagenes_Pueblos/Tlaxcala/Ixtenco/Ixtenco 3.jpg",
+      "Imagenes_Pueblos/Tlaxcala/Ixtenco/Ixtenco 4.jpg",
+      "Imagenes_Pueblos/Tlaxcala/Ixtenco/Ixtenco 5.jpg",
+      "Imagenes_Pueblos/Tlaxcala/Ixtenco/Ixtenco 6.jpg",
+      "Imagenes_Pueblos/Tlaxcala/Ixtenco/Ixtenco 7.jpg"
+    ]
+  },
+  "oaxaca": {
+    "huautladejimenez": [
+      "Imagenes_Pueblos/Oaxaca/Huautla de Jiménez/Huautla de Jiménez 1.jpg",
+      "Imagenes_Pueblos/Oaxaca/Huautla de Jiménez/Huautla de Jiménez 2.jpg",
+      "Imagenes_Pueblos/Oaxaca/Huautla de Jiménez/Huautla de Jiménez 3.jpg",
+      "Imagenes_Pueblos/Oaxaca/Huautla de Jiménez/Huautla de Jiménez 4.jpg",
+      "Imagenes_Pueblos/Oaxaca/Huautla de Jiménez/Huautla de Jiménez 5.jpg"
+    ],
+    "capulalpam": [
+      "Imagenes_Pueblos/Oaxaca/Capulalpam/Capulalpam 1.jpg",
+      "Imagenes_Pueblos/Oaxaca/Capulalpam/Capulalpam 2.jpg",
+      "Imagenes_Pueblos/Oaxaca/Capulalpam/Capulalpam 3.jpg",
+      "Imagenes_Pueblos/Oaxaca/Capulalpam/Capulalpam 4.jpg",
+      "Imagenes_Pueblos/Oaxaca/Capulalpam/Capulalpam 5.jpg"
+    ],
+    "juquila": [
+      "Imagenes_Pueblos/Oaxaca/Juquila/Juquila 1.jpg",
+      "Imagenes_Pueblos/Oaxaca/Juquila/Juquila 2.jpg",
+      "Imagenes_Pueblos/Oaxaca/Juquila/Juquila 3.jpg",
+      "Imagenes_Pueblos/Oaxaca/Juquila/Juquila 4.jpg",
+      "Imagenes_Pueblos/Oaxaca/Juquila/Juquila 5.jpg"
+    ]
+  },
+  "tamaulipas": {
+    "mier": [
+      "Imagenes_Pueblos/Tamaulipas/Mier/Mier 1.jpg",
+      "Imagenes_Pueblos/Tamaulipas/Mier/Mier 2.jpg",
+      "Imagenes_Pueblos/Tamaulipas/Mier/Mier 3.jpg",
+      "Imagenes_Pueblos/Tamaulipas/Mier/Mier 4.jpg",
+      "Imagenes_Pueblos/Tamaulipas/Mier/Mier 5.jpg",
+      "Imagenes_Pueblos/Tamaulipas/Mier/Mier 6.jpg"
+    ],
+    "tula": [
+      "Imagenes_Pueblos/Tamaulipas/Tula/Tula 1.jpg",
+      "Imagenes_Pueblos/Tamaulipas/Tula/Tula 2.jpg",
+      "Imagenes_Pueblos/Tamaulipas/Tula/Tula 3.jpg",
+      "Imagenes_Pueblos/Tamaulipas/Tula/Tula 4.webp",
+      "Imagenes_Pueblos/Tamaulipas/Tula/Tula 5.png",
+      "Imagenes_Pueblos/Tamaulipas/Tula/Tula 6.jpg"
+    ]
+  },
+  "coahuila": {
+    "arteaga": [
+      "Imagenes_Pueblos/Coahuila/Arteaga/Arteaga 1.jpg",
+      "Imagenes_Pueblos/Coahuila/Arteaga/Arteaga 10.jpg",
+      "Imagenes_Pueblos/Coahuila/Arteaga/Arteaga 11.jpg",
+      "Imagenes_Pueblos/Coahuila/Arteaga/Arteaga 12.jpg",
+      "Imagenes_Pueblos/Coahuila/Arteaga/Arteaga 13.jpg",
+      "Imagenes_Pueblos/Coahuila/Arteaga/Arteaga 2.jpg",
+      "Imagenes_Pueblos/Coahuila/Arteaga/Arteaga 3.jpg",
+      "Imagenes_Pueblos/Coahuila/Arteaga/Arteaga 4.jpg",
+      "Imagenes_Pueblos/Coahuila/Arteaga/Arteaga 5.jpg",
+      "Imagenes_Pueblos/Coahuila/Arteaga/Arteaga 6.jpg",
+      "Imagenes_Pueblos/Coahuila/Arteaga/Arteaga 7.png",
+      "Imagenes_Pueblos/Coahuila/Arteaga/Arteaga 8.jpg",
+      "Imagenes_Pueblos/Coahuila/Arteaga/Arteaga 9.jpg"
+    ],
+    "candela": [
+      "Imagenes_Pueblos/Coahuila/Candela/Candela 1.jpg",
+      "Imagenes_Pueblos/Coahuila/Candela/Candela 10.jpg",
+      "Imagenes_Pueblos/Coahuila/Candela/Candela 11.jpg",
+      "Imagenes_Pueblos/Coahuila/Candela/Candela 12.jpg",
+      "Imagenes_Pueblos/Coahuila/Candela/Candela 13.jpg",
+      "Imagenes_Pueblos/Coahuila/Candela/Candela 2.jpg",
+      "Imagenes_Pueblos/Coahuila/Candela/Candela 3.jpg",
+      "Imagenes_Pueblos/Coahuila/Candela/Candela 4.jpg",
+      "Imagenes_Pueblos/Coahuila/Candela/Candela 5.jpg",
+      "Imagenes_Pueblos/Coahuila/Candela/Candela 6.jpg",
+      "Imagenes_Pueblos/Coahuila/Candela/Candela 7.jpg",
+      "Imagenes_Pueblos/Coahuila/Candela/Candela 8.jpg",
+      "Imagenes_Pueblos/Coahuila/Candela/Candela 9.jpg"
+    ],
+    "muzquiz": [
+      "Imagenes_Pueblos/Coahuila/Múzquiz/Múzquiz 1.jpg",
+      "Imagenes_Pueblos/Coahuila/Múzquiz/Múzquiz 10.jpg",
+      "Imagenes_Pueblos/Coahuila/Múzquiz/Múzquiz 11.jpg",
+      "Imagenes_Pueblos/Coahuila/Múzquiz/Múzquiz 12.jpg",
+      "Imagenes_Pueblos/Coahuila/Múzquiz/Múzquiz 13.jpg",
+      "Imagenes_Pueblos/Coahuila/Múzquiz/Múzquiz 14.jpg",
+      "Imagenes_Pueblos/Coahuila/Múzquiz/Múzquiz 15.jpg",
+      "Imagenes_Pueblos/Coahuila/Múzquiz/Múzquiz 2.jpg",
+      "Imagenes_Pueblos/Coahuila/Múzquiz/Múzquiz 3.jpg",
+      "Imagenes_Pueblos/Coahuila/Múzquiz/Múzquiz 4.jpg",
+      "Imagenes_Pueblos/Coahuila/Múzquiz/Múzquiz 5.jpg",
+      "Imagenes_Pueblos/Coahuila/Múzquiz/Múzquiz 6.jpg",
+      "Imagenes_Pueblos/Coahuila/Múzquiz/Múzquiz 7.jpg",
+      "Imagenes_Pueblos/Coahuila/Múzquiz/Múzquiz 8.jpg",
+      "Imagenes_Pueblos/Coahuila/Múzquiz/Múzquiz 9.jpg"
+    ],
+    "parras": [
+      "Imagenes_Pueblos/Coahuila/Parras/Parras 1.jpg",
+      "Imagenes_Pueblos/Coahuila/Parras/Parras 10.jpg",
+      "Imagenes_Pueblos/Coahuila/Parras/Parras 11.jpg",
+      "Imagenes_Pueblos/Coahuila/Parras/Parras 12.jpg",
+      "Imagenes_Pueblos/Coahuila/Parras/Parras 13.jpg",
+      "Imagenes_Pueblos/Coahuila/Parras/Parras 14.jpg",
+      "Imagenes_Pueblos/Coahuila/Parras/Parras 15.jpg",
+      "Imagenes_Pueblos/Coahuila/Parras/Parras 16.jpg",
+      "Imagenes_Pueblos/Coahuila/Parras/Parras 17.jpg",
+      "Imagenes_Pueblos/Coahuila/Parras/Parras 18.jpg",
+      "Imagenes_Pueblos/Coahuila/Parras/Parras 2.jpg",
+      "Imagenes_Pueblos/Coahuila/Parras/Parras 3.jpg",
+      "Imagenes_Pueblos/Coahuila/Parras/Parras 4.jpg",
+      "Imagenes_Pueblos/Coahuila/Parras/Parras 5.jpg",
+      "Imagenes_Pueblos/Coahuila/Parras/Parras 6.jpg",
+      "Imagenes_Pueblos/Coahuila/Parras/Parras 7.jpg",
+      "Imagenes_Pueblos/Coahuila/Parras/Parras 8.jpg",
+      "Imagenes_Pueblos/Coahuila/Parras/Parras 9.jpg"
+    ]
+  },
+  "sonora": {
+    "magdalenadekino": [
+      "Imagenes_Pueblos/Sonora/Magdalena de Kino/Magdalena de Kino 1.jpg",
+      "Imagenes_Pueblos/Sonora/Magdalena de Kino/Magdalena de Kino 2.jpg",
+      "Imagenes_Pueblos/Sonora/Magdalena de Kino/Magdalena de Kino 3.jpg",
+      "Imagenes_Pueblos/Sonora/Magdalena de Kino/Magdalena de Kino 4.jpg",
+      "Imagenes_Pueblos/Sonora/Magdalena de Kino/Magdalena de Kino 5.jpg",
+      "Imagenes_Pueblos/Sonora/Magdalena de Kino/Magdalena de Kino 6.jpg",
+      "Imagenes_Pueblos/Sonora/Magdalena de Kino/Magdalena de Kino 7.jpg",
+      "Imagenes_Pueblos/Sonora/Magdalena de Kino/Magdalena de Kino 8.jpg"
+    ],
+    "alamos": [
+      "Imagenes_Pueblos/Sonora/Álamos/Álamos 1.jpg",
+      "Imagenes_Pueblos/Sonora/Álamos/Álamos 2.jpg",
+      "Imagenes_Pueblos/Sonora/Álamos/Álamos 3.jpg",
+      "Imagenes_Pueblos/Sonora/Álamos/Álamos 4.png",
+      "Imagenes_Pueblos/Sonora/Álamos/Álamos 5.jpg",
+      "Imagenes_Pueblos/Sonora/Álamos/Álamos 6.jpg",
+      "Imagenes_Pueblos/Sonora/Álamos/Álamos 7.jpg",
+      "Imagenes_Pueblos/Sonora/Álamos/Álamos 8.webp"
+    ],
+    "ures": [
+      "Imagenes_Pueblos/Sonora/Ures/Ures 1.jpg",
+      "Imagenes_Pueblos/Sonora/Ures/Ures 10.png",
+      "Imagenes_Pueblos/Sonora/Ures/Ures 2.jpg",
+      "Imagenes_Pueblos/Sonora/Ures/Ures 3.jpg",
+      "Imagenes_Pueblos/Sonora/Ures/Ures 4.jpg",
+      "Imagenes_Pueblos/Sonora/Ures/Ures 5.jpg",
+      "Imagenes_Pueblos/Sonora/Ures/Ures 6.jpg",
+      "Imagenes_Pueblos/Sonora/Ures/Ures 7.jpeg",
+      "Imagenes_Pueblos/Sonora/Ures/Ures 8.jpeg",
+      "Imagenes_Pueblos/Sonora/Ures/Ures 9.jpg"
+    ],
+    "sancarlos": [
+      "Imagenes_Pueblos/Sonora/San Carlos/San Carlos 1.webp",
+      "Imagenes_Pueblos/Sonora/San Carlos/San Carlos 2.webp",
+      "Imagenes_Pueblos/Sonora/San Carlos/San Carlos 3.jpg",
+      "Imagenes_Pueblos/Sonora/San Carlos/San Carlos 4.webp",
+      "Imagenes_Pueblos/Sonora/San Carlos/San Carlos 5.webp",
+      "Imagenes_Pueblos/Sonora/San Carlos/San Carlos 6.webp",
+      "Imagenes_Pueblos/Sonora/San Carlos/San Carlos 7.jpg",
+      "Imagenes_Pueblos/Sonora/San Carlos/San Carlos 8.jpg"
+    ]
+  },
+  "quintanaroo": {
+    "islamujeres": [
+      "Imagenes_Pueblos/QuintanaRoo/Isla Mujeres/Isla Mujeres 1.jpg",
+      "Imagenes_Pueblos/QuintanaRoo/Isla Mujeres/Isla Mujeres 2.jpg",
+      "Imagenes_Pueblos/QuintanaRoo/Isla Mujeres/Isla Mujeres 3.jpg",
+      "Imagenes_Pueblos/QuintanaRoo/Isla Mujeres/Isla Mujeres 4.jpg",
+      "Imagenes_Pueblos/QuintanaRoo/Isla Mujeres/Isla Mujeres 5.jpg",
+      "Imagenes_Pueblos/QuintanaRoo/Isla Mujeres/Isla Mujeres 6.webp"
+    ],
+    "bacalar": [
+      "Imagenes_Pueblos/QuintanaRoo/Bacalar/Bacalar 1.jpg",
+      "Imagenes_Pueblos/QuintanaRoo/Bacalar/Bacalar 2.jpg",
+      "Imagenes_Pueblos/QuintanaRoo/Bacalar/Bacalar 3.jpg",
+      "Imagenes_Pueblos/QuintanaRoo/Bacalar/Bacalar 4.jpg",
+      "Imagenes_Pueblos/QuintanaRoo/Bacalar/Bacalar 5.jpg",
+      "Imagenes_Pueblos/QuintanaRoo/Bacalar/Bacalar 6.jpg",
+      "Imagenes_Pueblos/QuintanaRoo/Bacalar/Bacalar 7.jpg",
+      "Imagenes_Pueblos/QuintanaRoo/Bacalar/Bacalar 8.jpg"
+    ],
+    "cozumel": [
+      "Imagenes_Pueblos/QuintanaRoo/Cozumel/Cozumel 1.jpg",
+      "Imagenes_Pueblos/QuintanaRoo/Cozumel/Cozumel 10.jpg",
+      "Imagenes_Pueblos/QuintanaRoo/Cozumel/Cozumel 11.jpg",
+      "Imagenes_Pueblos/QuintanaRoo/Cozumel/Cozumel 12.jpg",
+      "Imagenes_Pueblos/QuintanaRoo/Cozumel/Cozumel 2.jpg",
+      "Imagenes_Pueblos/QuintanaRoo/Cozumel/Cozumel 3.jpg",
+      "Imagenes_Pueblos/QuintanaRoo/Cozumel/Cozumel 4.jpg",
+      "Imagenes_Pueblos/QuintanaRoo/Cozumel/Cozumel 5.jpg",
+      "Imagenes_Pueblos/QuintanaRoo/Cozumel/Cozumel 6.jpg",
+      "Imagenes_Pueblos/QuintanaRoo/Cozumel/Cozumel 7.jpg",
+      "Imagenes_Pueblos/QuintanaRoo/Cozumel/Cozumel 8.jpg",
+      "Imagenes_Pueblos/QuintanaRoo/Cozumel/Cozumel 9.jpg"
+    ],
+    "tulum": [
+      "Imagenes_Pueblos/QuintanaRoo/Tulum/Tulum 1.jpg",
+      "Imagenes_Pueblos/QuintanaRoo/Tulum/Tulum 2.jpg",
+      "Imagenes_Pueblos/QuintanaRoo/Tulum/Tulum 3.jpg",
+      "Imagenes_Pueblos/QuintanaRoo/Tulum/Tulum 4.jpg",
+      "Imagenes_Pueblos/QuintanaRoo/Tulum/Tulum 5.webp"
+    ]
+  },
+  "veracruz": {
+    "naolincodevictoria": [
+      "Imagenes_Pueblos/Veracruz/Naolinco de Victoria/Naolinco de Victoria 1.jpg",
+      "Imagenes_Pueblos/Veracruz/Naolinco de Victoria/Naolinco de Victoria 2.jpg",
+      "Imagenes_Pueblos/Veracruz/Naolinco de Victoria/Naolinco de Victoria 3.jpg",
+      "Imagenes_Pueblos/Veracruz/Naolinco de Victoria/Naolinco de Victoria 4.jpg",
+      "Imagenes_Pueblos/Veracruz/Naolinco de Victoria/Naolinco de Victoria 5.jpg",
+      "Imagenes_Pueblos/Veracruz/Naolinco de Victoria/Naolinco de Victoria 6.jpg",
+      "Imagenes_Pueblos/Veracruz/Naolinco de Victoria/Naolinco de Victoria 7.jpg",
+      "Imagenes_Pueblos/Veracruz/Naolinco de Victoria/Naolinco de Victoria 8.jpg",
+      "Imagenes_Pueblos/Veracruz/Naolinco de Victoria/Naolinco de Victoria 9.jpg"
+    ],
+    "cordoba": [
+      "Imagenes_Pueblos/Veracruz/Córdoba/Córdoba 1.jpg",
+      "Imagenes_Pueblos/Veracruz/Córdoba/Córdoba 2.jpg",
+      "Imagenes_Pueblos/Veracruz/Córdoba/Córdoba 3.jpg",
+      "Imagenes_Pueblos/Veracruz/Córdoba/Córdoba 4.jpg",
+      "Imagenes_Pueblos/Veracruz/Córdoba/Córdoba 5.jpg",
+      "Imagenes_Pueblos/Veracruz/Córdoba/Córdoba 6.jpg"
+    ],
+    "orizaba": [
+      "Imagenes_Pueblos/Veracruz/Orizaba/Orizaba 1.jpg",
+      "Imagenes_Pueblos/Veracruz/Orizaba/Orizaba 2.jpg",
+      "Imagenes_Pueblos/Veracruz/Orizaba/Orizaba 3.jpg",
+      "Imagenes_Pueblos/Veracruz/Orizaba/Orizaba 4.jpg"
+    ],
+    "coatepec": [
+      "Imagenes_Pueblos/Veracruz/Coatepec/Coatepec 1.jpg",
+      "Imagenes_Pueblos/Veracruz/Coatepec/Coatepec 2.jpg",
+      "Imagenes_Pueblos/Veracruz/Coatepec/Coatepec 3.png",
+      "Imagenes_Pueblos/Veracruz/Coatepec/Coatepec 4.jpg",
+      "Imagenes_Pueblos/Veracruz/Coatepec/Coatepec 5.png",
+      "Imagenes_Pueblos/Veracruz/Coatepec/Coatepec 6.jpg",
+      "Imagenes_Pueblos/Veracruz/Coatepec/Coatepec 7.png"
+    ]
+  }
+}

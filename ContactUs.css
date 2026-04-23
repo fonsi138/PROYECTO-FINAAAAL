@@ -1,0 +1,190 @@
+/* RESET */
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:system-ui, -apple-system, sans-serif;
+}
+
+body{
+  color:#000;
+  min-height:100vh;
+}
+
+
+/* NAVBAR */
+
+.navbar{
+  position:absolute;
+  top:0;
+  left:0;
+  width:100%;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:25px 60px;
+  z-index:100;
+}
+
+
+/* LOGO */
+
+.logo img{
+  height:40px;
+  width:auto;
+}
+
+
+/* MENU */
+
+.menu{
+  list-style:none;
+  display:flex;
+  gap:30px;
+  padding:10px 30px;
+  border-radius:30px;
+  background:rgba(255,255,255,0.15);
+  backdrop-filter:blur(10px);
+}
+
+.menu li{
+  color:white;
+}
+
+.menu a{
+  color:white;
+  text-decoration:none;
+}
+
+
+/* PROFILE */
+
+.profile{
+  font-size:22px;
+  color:white;
+}
+
+
+/* HERO */
+
+.terms-hero{
+  position:relative;
+  min-height:100vh;
+
+  background:url("Imagenes/BellasArtes.jpg") center/cover no-repeat;
+
+  display:flex;
+  align-items:center;
+  padding:0 8%;
+  color:white;
+}
+
+
+/* OVERLAY OSCURO */
+
+.overlay{
+  position:absolute;
+  inset:0;
+  background:rgba(0,0,0,0.35);
+}
+
+
+/* CONTENT */
+
+.content{
+  position:relative;
+  max-width:1000px;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:60px;
+  align-items:center;
+}
+
+.content h1{
+  font-size:64px;
+  font-weight:700;
+  line-height:1.1;
+}
+
+.content p{
+  font-size:14px;
+  line-height:1.8;
+  opacity:0.9;
+  margin-top:20px;
+}
+
+
+/* FORM */
+
+.contact-form{
+  display:flex;
+  flex-direction:column;
+  gap:16px;
+}
+
+.contact-form input,
+.contact-form textarea{
+  padding:14px;
+  border-radius:8px;
+  border:none;
+  outline:none;
+  background:rgba(255,255,255,0.95);
+}
+
+.contact-form textarea{
+  height:120px;
+  resize:none;
+}
+
+.contact-form button{
+  padding:14px;
+  border:none;
+  border-radius:8px;
+  font-weight:600;
+  background:white;
+  cursor:pointer;
+}
+
+.contact-form button:hover{
+  background:#eaeaea;
+}
+
+
+/* FOOTER */
+
+.site-footer{
+  background:linear-gradient(to bottom,#1e1e1e,#141414);
+  color:#bdbdbd;
+  padding:60px 80px 30px;
+  font-size:.95rem;
+}
+
+.footer-top{
+  display:flex;
+  gap:120px;
+  padding-bottom:40px;
+}
+
+.footer-column h4{
+  color:white;
+  margin-bottom:16px;
+}
+
+.footer-column a{
+  display:block;
+  color:#bdbdbd;
+  text-decoration:none;
+  margin-bottom:10px;
+}
+
+.footer-column a:hover{
+  color:white;
+}
+
+.footer-bottom{
+  border-top:1px solid #333;
+  padding-top:20px;
+  color:#8e8e8e;
+  font-size:.85rem;
+}

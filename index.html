@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tlalli</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header class="hero" id="hero-carousel">
+  <div class="hero-slider">
+    <div class="hero-slide is-active"></div>
+    <div class="hero-slide is-next"></div>
+  </div>
+
+  <nav class="navbar">
+
+    <div class="logo logo-white">
+      <img src="TlalliLogo.png" alt="Tlalli logo">
+    </div>
+
+    <ul class="menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="map.html">Map</a></li>
+      <li><a href="wishlist.html">Wishlist</a></li>
+    </ul>
+
+    <a class="profile" href="login.html" aria-label="Profile"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 12a4 4 0 1 0-4-4 4 4 0 0 0 4 4Zm0 2c-4 0-7 2-7 4.5V20h14v-1.5C19 16 16 14 12 14Z"/></svg></a>
+
+  </nav>
+
+  <div class="hero-cta">
+    <h1>Descubre México</h1>
+    <a class="hero-button" href="map.html">Ir al mapa</a>
+  </div>
+
+</header>
+
+<section class="destinations">
+
+  <h2>Top Destinations</h2>
+
+  <div class="cards">
+
+    <a class="card-link" href="pueblo.html?state=Chiapas&town=Palenque">
+      <div class="card">
+        <img src="Imagenes/palenque.jpg" alt="">
+        <span>Palenque<br><strong>Chiapas</strong></span>
+      </div>
+    </a>
+
+    <a class="card-link" href="pueblo.html?state=Estado%20de%20Mexico&town=Valle%20de%20Bravo">
+      <div class="card">
+        <img src="Imagenes/Valle_de_Bravo.jpeg" alt="">
+        <span>Valle de Bravo<br><strong>Estado de Mexico</strong></span>
+      </div>
+    </a>
+
+    <a class="card-link" href="pueblo.html?state=Estado%20de%20Mexico&town=Teotihuacan">
+      <div class="card">
+        <img src="Imagenes/Teotihuacan.png" alt="">
+        <span>Teotihuacan<br><strong>Estado de Mexico</strong></span>
+      </div>
+    </a>
+
+    <a class="card-link" href="pueblo.html?state=Puebla&town=Cholula">
+      <div class="card">
+        <img src="Imagenes/Cholula.jpeg" alt="">
+        <span>Cholula<br><strong>Puebla</strong></span>
+      </div>
+    </a>
+
+  </div>
+
+</section>
+
+<section class="cta">
+
+  <div class="cta-content">
+    <p>Want to receive updates?</p>
+    <a href="signup.html"><button>Sign up</button></a>
+  </div>
+
+</section>
+
+<section class="experience-lab">
+  <div class="audio-panel">
+    <h3>Audio Guide</h3>
+    <p>Activa una pista ambiental para navegar por el sitio.</p>
+    <div class="audio-controls">
+      <button type="button" id="audio-toggle" class="lab-btn">Play</button>
+      <label for="audio-volume">Volumen</label>
+      <input id="audio-volume" type="range" min="0" max="100" value="35">
+    </div>
+  </div>
+
+  <div class="chart-panel">
+    <h3>Popularidad De Destinos</h3>
+    <p>Pasa el cursor sobre cada barra para ver visitas estimadas.</p>
+    <canvas id="destinations-chart" width="680" height="280" aria-label="Grafico de popularidad"></canvas>
+    <div id="chart-tooltip" class="chart-tooltip" aria-live="polite"></div>
+  </div>
+</section>
+
+<footer class="site-footer">
+
+  <div class="footer-top">
+
+    <div class="footer-column">
+      <h4>Main</h4>
+      <a href="index.html">Home</a>
+      <a href="map.html">Map</a>
+      <a href="wishlist.html">Wishlist</a>
+    </div>
+
+    <div class="footer-column">
+      <h4>Support</h4>
+      <a href="terms.html">Terms & Conditions</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="contact.html">Contact us</a>
+    </div>
+
+    <div class="footer-column">
+      <h4>Socials</h4>
+      <a href="#">Instagram</a>
+      <a href="#">Facebook</a>
+      <a href="#">X</a>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    ©2026 TLALLI all rights reserved
+  </div>
+
+</footer>
+
+<script>
+  const images = [
+    "Imagenes/carrusel1.jpeg",
+    "Imagenes/carrusel2.jpeg",
+    "Imagenes/carrusel3.jpeg",
+    "Imagenes/CDMX1.jpeg"
+  ];
+
+  const activeSlide = document.querySelector(".hero-slide.is-active");
+  const nextSlide = document.querySelector(".hero-slide.is-next");
+  let current = 0;
+
+  function setSlide(el, index) {
+    el.style.backgroundImage = `url('${images[index]}')`;
+  }
+
+  setSlide(activeSlide, current);
+  setSlide(nextSlide, (current + 1) % images.length);
+
+  setInterval(() => {
+    const nextIndex = (current + 1) % images.length;
+    setSlide(nextSlide, nextIndex);
+
+    activeSlide.classList.remove("slide-out");
+    nextSlide.classList.remove("slide-in");
+
+    void nextSlide.offsetWidth;
+
+    activeSlide.classList.add("slide-out");
+    nextSlide.classList.add("slide-in");
+
+    setTimeout(() => {
+      activeSlide.classList.remove("is-active", "slide-out");
+      nextSlide.classList.remove("is-next", "slide-in");
+
+      activeSlide.classList.add("is-next");
+      nextSlide.classList.add("is-active");
+
+      current = nextIndex;
+      setSlide(activeSlide, (current + 1) % images.length);
+    }, 1000);
+  }, 5000);
+</script>
+
+<script>
+  const audioToggle = document.getElementById('audio-toggle');
+  const audioVolume = document.getElementById('audio-volume');
+  let audioContext = null;
+  let masterGain = null;
+  let noteTimer = null;
+  let noteIndex = 0;
+  let isPlayingAudio = false;
+
+  const ambientNotes = [261.63, 293.66, 329.63, 392.0, 349.23, 293.66];
+
+  function initAudio() {
+    if (audioContext) return;
+    audioContext = new (window.AudioContext || window.webkitAudioContext)();
+    masterGain = audioContext.createGain();
+    masterGain.gain.value = Number(audioVolume.value) / 100;
+    masterGain.connect(audioContext.destination);
+  }
+
+  function playAmbientNote() {
+    if (!isPlayingAudio || !audioContext || !masterGain) return;
+    const osc = audioContext.createOscillator();
+    const noteGain = audioContext.createGain();
+    const now = audioContext.currentTime;
+    const frequency = ambientNotes[noteIndex % ambientNotes.length];
+
+    osc.type = 'triangle';
+    osc.frequency.value = frequency;
+    noteGain.gain.setValueAtTime(0.0001, now);
+    noteGain.gain.exponentialRampToValueAtTime(0.16, now + 0.03);
+    noteGain.gain.exponentialRampToValueAtTime(0.0001, now + 0.42);
+
+    osc.connect(noteGain);
+    noteGain.connect(masterGain);
+    osc.start(now);
+    osc.stop(now + 0.45);
+
+    noteIndex += 1;
+  }
+
+  function startAmbient() {
+    initAudio();
+    if (audioContext.state === 'suspended') {
+      audioContext.resume();
+    }
+    if (noteTimer) clearInterval(noteTimer);
+    isPlayingAudio = true;
+    audioToggle.textContent = 'Pause';
+    playAmbientNote();
+    noteTimer = setInterval(playAmbientNote, 460);
+  }
+
+  function stopAmbient() {
+    isPlayingAudio = false;
+    audioToggle.textContent = 'Play';
+    if (noteTimer) {
+      clearInterval(noteTimer);
+      noteTimer = null;
+    }
+  }
+
+  audioToggle.addEventListener('click', () => {
+    if (isPlayingAudio) {
+      stopAmbient();
+    } else {
+      startAmbient();
+    }
+  });
+
+  audioVolume.addEventListener('input', () => {
+    if (masterGain) {
+      masterGain.gain.value = Number(audioVolume.value) / 100;
+    }
+  });
+
+  const chartCanvas = document.getElementById('destinations-chart');
+  const chartTooltip = document.getElementById('chart-tooltip');
+  const ctx = chartCanvas.getContext('2d');
+  const chartData = [
+    { label: 'Palenque', value: 88 },
+    { label: 'Mazamitla', value: 76 },
+    { label: 'Cholula', value: 69 },
+    { label: 'Loreto', value: 63 },
+    { label: 'Calvillo', value: 58 }
+  ];
+  const bars = [];
+
+  function drawChart(hoverIndex = -1) {
+    const w = chartCanvas.width;
+    const h = chartCanvas.height;
+    const pad = 36;
+    const baseY = h - pad;
+    const maxValue = 100;
+    const barGap = 18;
+    const barWidth = (w - pad * 2 - barGap * (chartData.length - 1)) / chartData.length;
+
+    ctx.clearRect(0, 0, w, h);
+    ctx.fillStyle = '#101010';
+    ctx.fillRect(0, 0, w, h);
+
+    ctx.strokeStyle = '#2f2f2f';
+    ctx.lineWidth = 1;
+    for (let i = 0; i <= 5; i += 1) {
+      const y = baseY - (i * (h - pad * 2) / 5);
+      ctx.beginPath();
+      ctx.moveTo(pad, y);
+      ctx.lineTo(w - pad, y);
+      ctx.stroke();
+    }
+
+    ctx.font = '12px Trebuchet MS';
+    ctx.textAlign = 'center';
+    bars.length = 0;
+    chartData.forEach((item, index) => {
+      const x = pad + index * (barWidth + barGap);
+      const barHeight = (item.value / maxValue) * (h - pad * 2);
+      const y = baseY - barHeight;
+      const isHover = hoverIndex === index;
+
+      ctx.fillStyle = isHover ? '#ff9ad8' : '#b0297b';
+      ctx.fillRect(x, y, barWidth, barHeight);
+      ctx.fillStyle = '#ffffff';
+      ctx.fillText(item.label, x + barWidth / 2, h - 12);
+      bars.push({ x, y, w: barWidth, h: barHeight, item, index });
+    });
+  }
+
+  drawChart();
+
+  chartCanvas.addEventListener('mousemove', (event) => {
+    const rect = chartCanvas.getBoundingClientRect();
+    const mx = ((event.clientX - rect.left) / rect.width) * chartCanvas.width;
+    const my = ((event.clientY - rect.top) / rect.height) * chartCanvas.height;
+    const hit = bars.find((bar) => mx >= bar.x && mx <= bar.x + bar.w && my >= bar.y && my <= bar.y + bar.h);
+
+    if (hit) {
+      drawChart(hit.index);
+      chartTooltip.textContent = `${hit.item.label}: ${hit.item.value} visitas estimadas`;
+      chartTooltip.style.opacity = '1';
+      return;
+    }
+    drawChart();
+    chartTooltip.style.opacity = '0';
+  });
+
+  chartCanvas.addEventListener('mouseleave', () => {
+    drawChart();
+    chartTooltip.style.opacity = '0';
+  });
+</script>
+
+  <script src="app.js"></script>
+</body>
+</html>

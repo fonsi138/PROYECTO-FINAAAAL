@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recuperar contraseña | Tlalli</title>
+  <link rel="stylesheet" href="ui.css">
+  <link rel="stylesheet" href="auth.css">
+</head>
+<body>
+  <section class="hero-panel" style="background-image: url('Imagenes/CDMX1.jpeg');">
+    <nav class="navbar">
+      <div class="logo logo-white">
+        <a href="index.html"><img src="TlalliLogo.png" alt="Tlalli logo"></a>
+      </div>
+
+      <ul class="menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="map.html">Map</a></li>
+        <li><a href="wishlist.html">Wishlist</a></li>
+      </ul>
+
+      <a class="profile" href="login.html" aria-label="Profile">
+        <svg class="profile-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 12a4 4 0 1 0-4-4 4 4 0 0 0 4 4Zm0 2c-4 0-7 2-7 4.5V20h14v-1.5C19 16 16 14 12 14Z"/></svg>
+      </a>
+    </nav>
+
+    <div class="hero-content">
+      <div class="auth-grid">
+        <div class="auth-left">
+          <h1>Recuperar contraseña</h1>
+          <p>Ingresa tu correo y define una nueva contraseña para volver a entrar a tu cuenta Tlalli.</p>
+        </div>
+
+        <div class="auth-right">
+          <form class="auth-form" id="recover-form" novalidate>
+            <input type="email" name="email" placeholder="Correo de tu cuenta" required>
+            <input type="password" name="password" placeholder="Nueva contraseña" required minlength="8">
+            <input type="password" name="confirmPassword" placeholder="Confirmar contraseña" required minlength="8">
+            <button type="submit">Actualizar contraseña</button>
+            <p class="form-feedback" id="recover-feedback" aria-live="polite"></p>
+          </form>
+          <div class="auth-switch">
+            ¿Ya la recordaste? <a href="login.html">Inicia sesión aquí</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div class="footer-column">
+        <h4>Main</h4>
+        <a href="index.html">Home</a>
+        <a href="map.html">Map</a>
+        <a href="wishlist.html">Wishlist</a>
+      </div>
+
+      <div class="footer-column">
+        <h4>Support</h4>
+        <a href="terms.html">Terms & Conditions</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="contact.html">Contact us</a>
+      </div>
+
+      <div class="footer-column">
+        <h4>Socials</h4>
+        <a href="#">Instagram</a>
+        <a href="#">Facebook</a>
+        <a href="#">X</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      ©2026 TLALLI all rights reserved
+    </div>
+  </footer>
+  <script src="forms.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
